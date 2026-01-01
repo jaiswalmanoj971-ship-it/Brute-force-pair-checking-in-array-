@@ -1,0 +1,45 @@
+ #include<iostream>
+using namespace std;
+
+int main(){
+  int arr[]={5,8,2,9,4,7};
+  int target=12;
+  for(int i=0;i<6;i++){
+    for(int p=5;p>=0;p--){
+      if(arr[i]+arr[p]==target){
+        cout<<"the sum of target is "<<i<<"+"<<p<<endl;
+      }
+    }
+  }
+
+
+
+
+
+   
+  return 0;
+}
+
+
+
+ #include<iostream>
+using namespace std;
+
+int main(){
+  int arr[]={5,8,2,9,4,7};
+  int target=12;
+  int lenght=sizeof(arr)/sizeof(arr[0]);
+  for(int i=0;i<6;i++){
+      for(int p=0+i;p<lenght;p++){
+          if(arr[i]+arr[p]==target){
+              cout<<"Where we find sum is eqaul to target is :"<<i<<"+"<<p<<endl;
+          }
+      }
+  }
+
+
+
+
+   
+  return 0;
+}
